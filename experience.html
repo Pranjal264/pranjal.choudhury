@@ -24,16 +24,7 @@
   </head>
   <body>
     <header>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="education.html">Education</a></li>
-          <li><a href="experience.html">Research</a></li>
-          <li><a href="readings.html">Suggested Readings</a></li>
-          <li><a href="contact.html">Contact Me</a></li>
-        </ul>
-        <!-- <button class="menu-toggle">&#9776;</button>   -->
-      </nav>
+      <nav class="site-nav" aria-label="Main navigation"><div class="nav-inner"><a class="site-mark" href="index.html" aria-label="Pranjal Choudhury — home">PC<span>.</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span></button><ul id="primary-navigation"><li><a href="index.html">Home</a></li><li><a href="education.html">Education</a></li><li><a href="experience.html" aria-current="page">Research</a></li><li><a href="readings.html">Suggested Readings</a></li><li><a href="contact.html">Contact</a></li></ul></div></nav>
     </header>
 
     <main>
@@ -45,8 +36,15 @@
           <div class="experience-grid">
             <!-- Left Column -->
             <div class="experience-column">
+              <section class="thesis-placeholder" id="phd-thesis" aria-labelledby="thesis-heading">
+                <p class="section-kicker">Doctoral research</p><h3 id="thesis-heading">PhD thesis</h3>
+                <p>Here is my My PhD thesis .</p>
+                <a class="text-link thesis-link" href="https://gyan.iitg.ac.in/handle/123456789/3197">Link to IITG library page <span aria-hidden="true">↗</span></a></section>
+
               <!-- Publications Subsection -->
               <div class="experience-subsection">
+                
+
                 <h3>Publications</h3>
                 <ul>
                   <li>
@@ -448,10 +446,8 @@
       </section>
     </main>
 
-    <!-- <footer>
-      <p style="text-align: center">
-        © Pranjal Choudhury | All Rights Reserved
-      </p>
-    </footer> -->
-  </body>
+    <!--  -->
+  <footer class="site-footer"><div class="footer-inner"><span>Pranjal Choudhury</span><span>© Pranjal Choudhury | All Rights Reserved</span></div></footer>
+<script src="script.js"></script>
+</body>
 </html>

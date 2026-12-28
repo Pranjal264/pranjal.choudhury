@@ -25,16 +25,7 @@
   <body>
     <header>
       
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="education.html">Education</a></li>
-          <li><a href="experience.html">Research</a></li>
-          <li><a href="readings.html">Suggested Readings</a></li>
-          <li><a href="contact.html">Contact Me</a></li>
-        </ul>
-        <!-- <button class="menu-toggle">&#9776;</button> -->
-      </nav>
+      <nav class="site-nav" aria-label="Main navigation"><div class="nav-inner"><a class="site-mark" href="index.html" aria-label="Pranjal Choudhury — home">PC<span>.</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span></button><ul id="primary-navigation"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="education.html">Education</a></li><li><a href="experience.html">Research</a></li><li><a href="readings.html">Suggested Readings</a></li><li><a href="contact.html">Contact</a></li></ul></div></nav>
     </header>
 
     <main>
@@ -56,13 +47,13 @@
               <span id="dynamic-text"> a budding physicist</span>
             </p>
             <a
-              href="assets/CV_pranjal_2.pdf"
+              href="assets/CV_Pranjal_Choudhury.pdf"
               target="_blank"
               class="cv-button"
               download
               rel="noopener noreferrer"
             >
-              Download My CV
+              My CV
             </a>
 
             <p class="aaa">My social links:</p>
@@ -155,12 +146,12 @@
         <h2 class="section-title">About Me</h2>
         <div class="about-content">
           <p class="bio-text">
-            I am a physics student specializing in optics, with experience in
-            theoretical, computational, and experimental optics, focusing on
+            <!-- I am a physics graduate specializing in optics, with experience in
+            theoretical, computational, and experimental optics, focusing on biomedical
             imaging. My PhD work involves designing a clinical grade super
-            resolution microscope for application in biomedical optics, and I am
-            currently developing a near-real-time image reconstruction
-            methodology for Single Molecule Localization Microscopy. The work
+            resolution microscope for application in biomedical optics, and I have
+            developed a near-real-time image reconstruction methodology for Single Molecule 
+            Localization Microscopy. The work
             involves various aspects of algorithm development and image
             processing including the use of Machine Learning / Deep Neural
             Networks. Additionally I am exploring the application of structured
@@ -170,7 +161,12 @@
             enjoy reading both fiction and non-fiction. I also have a deep
             interest in studying India’s rich history and cultural heritage.
             Additionally, I am a passionate football fan and a dedicated
-            supporter of NorthEast United FC and FC Barcelona.
+            supporter of NorthEast United FC and FC Barcelona. -->
+            <p>I am a physicist with a PhD in Physics, specializing in optics, computational imaging, and biomedical imaging. My research interests span theoretical, computational, and experimental optics, with a particular focus on developing imaging systems and computational methods for optical microscopy.</p>
+            <p>My doctoral research focused on improving single-molecule localization microscopy (SMLM) for super-resolution imaging, encompassing the development of a cost-effective microscope platform and computational techniques for image reconstruction. This work involved algorithm development, image processing, machine learning, and deep learning for improved localization and reconstruction of single-molecule images. I have also worked on wavefront sensing, aberration estimation, structured light, and adaptive optics.</p>
+            <p>Beyond research, I have experience developing scientific software and imaging solutions, including Python-based image-processing pipelines and real-time microscopy applications. I am interested in exploring opportunities in both academic research and industrial R&D, particularly in optics, photonics, microscopy, computational imaging, and computer vision.</p>
+            <p>I have also been actively involved with SPIE and OPTICA, contributing to scientific outreach activities, technical talks, and hands-on workshops aimed at promoting science and optics.</p>
+            <p>Outside my professional interests, I enjoy reading fiction and non-fiction, exploring India's history and cultural heritage, and following football. I am a passionate supporter of NorthEast United FC and FC Barcelona.</p>
           </p>
           <div class="about-images">
             <img
@@ -227,6 +223,12 @@
               class="about-pic"
               onclick="openModal(8)"
             />
+            <img
+              src="images/personal/10.png"
+              alt="With PhD Defence Doctoral Committe"
+              class="about-pic"
+              onclick="openModal(9)"
+            />
           </div>
         </div>
       </section>
@@ -242,11 +244,8 @@
       </div>
     </main>
 
-    <!-- <footer>
-      <p style="text-align: center">
-        © Pranjal Choudhury | All Rights Reserved
-      </p>
-    </footer> -->
-    <script src="script.js"></script>
-  </body>
+    <!--  -->
+  <footer class="site-footer"><div class="footer-inner"><span>Pranjal Choudhury</span><span>© Pranjal Choudhury | All Rights Reserved</span></div></footer>
+<script src="script.js"></script>
+</body>
 </html>

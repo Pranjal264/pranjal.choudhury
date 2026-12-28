@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="google-site-verification"
+      content="wB8DDuPlU2Jd7DZvm43DKjBvoD0lWSYeiGNy6EljEvI"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pranjal Choudhury - Researcher at IIT Guwahati, working in optics and biomedical research."
+    />
+    <meta
+      name="keywords"
+      content="Pranjal Choudhury, IIT Guwahati, Tezpur University, Imperial College London, optics, microscopy, biomedical research"
+    />
+    <title>Pranjal's Personal Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="experience.html">Research</a></li>
+          <li><a href="readings.html">Suggested Readings</a></li>
+          <li><a href="contact.html">Contact Me</a></li>
+        </ul>
+        <!-- <button class="menu-toggle">&#9776;</button> -->
+      </nav>
+    </header>
+
+    <main>
+      <!-- Home Section -->
+      <section id="home">
+        <div class="home-container">
+          <div class="profile-container">
+            <img
+              src="images/profile2_compressed.png"
+              alt="Profile Picture"
+              class="profile-pic"
+              onclick="openProfileModal()"
+            />
+          </div>
+          <div class="content-container">
+            <h1 class="name">Pranjal Choudhury</h1>
+            <p class="aaa">I am</p>
+            <p class="dynamic-text">
+              <span id="dynamic-text"> a budding physicist</span>
+            </p>
+            <a
+              href="assets/CV_pranjal_2.pdf"
+              target="_blank"
+              class="cv-button"
+              download
+              rel="noopener noreferrer"
+            >
+              Download My CV
+            </a>
+
+            <p class="aaa">My social links:</p>
+            <div class="social-links">
+              <a
+                href="https://github.com/pranjal264"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="images/logos/github.png"
+                  alt="GitHub"
+                  class="social-icon"
+                />
+              </a>
+              <a
+                href="https://www.researchgate.net/profile/Pranjal-Choudhury-3"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="images/logos/RG_Logo.png"
+                  alt="ResearchGate"
+                  class="social-icon"
+                />
+              </a>
+              <a
+                href="https://scholar.google.com/citations?user=xZM7s6gAAAAJ&hl=en&oi=ao"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="images/logos/scholar.png"
+                  alt="Google Scholar"
+                  class="social-icon"
+                />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/pranjalchoudhury14"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="images/logos/linkedin.png"
+                  alt="LinkedIn"
+                  class="social-icon"
+                />
+              </a>
+              <a
+                href="https://www.x.com/_pranjal14/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="images/logos/X_twitter.png"
+                  alt="X"
+                  class="social-icon"
+                />
+              </a>
+              <a
+                href="https://www.goodreads.com/user/show/181902255-pranjal-choudhury"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="images/logos/goodreads.png"
+                  alt="Goodreads"
+                  class="social-icon"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Profile Modal -->
+      <div id="profileModal" class="modal" onclick="closeProfileModal()">
+        <div class="modal-content" onclick="event.stopPropagation();">
+          <span class="close" onclick="closeProfileModal()">&times;</span>
+          <img
+            src="images/profile2_compressed.png"
+            alt="Profile Picture"
+            class="modal-image"
+          />
+        </div>
+      </div>
+
+      <!-- About Me Section -->
+      <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <p class="bio-text">
+            I am a physics student specializing in optics, with experience in
+            theoretical, computational, and experimental optics, focusing on
+            imaging. My PhD work involves designing a clinical grade super
+            resolution microscope for application in biomedical optics, and I am
+            currently developing a near-real-time image reconstruction
+            methodology for Single Molecule Localization Microscopy. The work
+            involves various aspects of algorithm development and image
+            processing including the use of Machine Learning / Deep Neural
+            Networks. Additionally I am exploring the application of structured
+            light and adaptive optics. I am actively involved with SPIE and
+            OPTICA, organizing scientific outreach programs, talks, and hands-on
+            workshops to promote science and optics. Outside of research, I
+            enjoy reading both fiction and non-fiction. I also have a deep
+            interest in studying India’s rich history and cultural heritage.
+            Additionally, I am a passionate football fan and a dedicated
+            supporter of NorthEast United FC and FC Barcelona.
+          </p>
+          <div class="about-images">
+            <img
+              src="images/personal/1.jpg"
+              alt="Research work"
+              class="about-pic"
+              onclick="openModal(0)"
+            />
+            <img
+              src="images/personal/2.jpg"
+              alt="Conference presentation"
+              class="about-pic"
+              onclick="openModal(1)"
+            />
+            <img
+              src="images/personal/3.JPG"
+              alt="Outreach event"
+              class="about-pic"
+              onclick="openModal(2)"
+            />
+            <img
+              src="images/personal/4.jpg"
+              alt="With Imperial College Biophotonics group"
+              class="about-pic"
+              onclick="openModal(3)"
+            />
+            <img
+              src="images/personal/5.png"
+              alt="at IISC Bangalore"
+              class="about-pic"
+              onclick="openModal(4)"
+            />
+            <img
+              src="images/personal/6.jpg"
+              alt="With Imperial College GDF Fellows 2024"
+              class="about-pic"
+              onclick="openModal(5)"
+            />
+            <img
+              src="images/personal/7.jpeg"
+              alt="At Marienplatz Munich"
+              class="about-pic"
+              onclick="openModal(6)"
+            />
+            <img
+              src="images/personal/8.jpg"
+              alt="At ECBO 2025 Munich"
+              class="about-pic"
+              onclick="openModal(7)"
+            />
+            <img
+              src="images/personal/9.jpg"
+              alt="At Optica FioLS with Nobel Laureate David J. Wineland"
+              class="about-pic"
+              onclick="openModal(8)"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Image Modal -->
+      <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img
+          class="modal-content"
+          id="modalImage"
+          oncontextmenu="return false;"
+        />
+      </div>
+    </main>
+
+    <!-- <footer>
+      <p style="text-align: center">
+        © Pranjal Choudhury | All Rights Reserved
+      </p>
+    </footer> -->
+    <script src="script.js"></script>
+  </body>
+</html>
