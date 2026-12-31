@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="google-site-verification" content="wB8DDuPlU2Jd7DZvm43DKjBvoD0lWSYeiGNy6EljEvI" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Research in single-molecule localization microscopy, computational imaging, real-time microscopy, wavefront sensing and optical instrumentation by Pranjal Choudhury." />
+  <title>Research | Pranjal Choudhury</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="research.css" />
+  <link rel="stylesheet" href="research-layout.css" />
+</head>
+<script data-goatcounter="https://pranjal-choudhury.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<body>
+<header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="site-mark" href="index.html" aria-label="Pranjal Choudhury — home">PC<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span></button>
+      <ul id="primary-navigation">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="publications&experience.html">Publications</a></li>
+        <li><a href="readings.html">Suggested Readings</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<main class="research-page">
+  <section class="research-intro">
+    <div class="research-wrap">
+      <p class="section-kicker">Research overview</p>
+      <h1>Optical Imaging, Mcroscopy<br><em>& Image Processing.</em></h1>
+      <p class="research-lede">My work combines optical instrumentation, computational imaging and machine learning to improve fluorescence microscopy images and reconstruct information.</p>
+      <p class="research-note">The figures below are explanatory schematics unless explicitly identified as quantitative results. They are not presented as raw experimental images.</p>
+    </div>
+  </section>
+
+  <section class="research-topic" id="smlm">
+    <div class="research-wrap">
+      <div class="topic-heading">
+        <span class="topic-index">01</span>
+        <div>
+          <p class="section-kicker">Computational super-resolution</p>
+          <h2>Single-molecule localisation microscopy</h2>
+        </div>
+      </div>
+      <p class="topic-copy">SMLM reconstructs a super-resolved image by estimating the positions of individual emitters over a sequence of camera frames. My work addresses the computational steps that connect noisy, diffraction-limited measurements to reliable localisations: adaptive PSF detection, sub-pixel localisation and reconstruction.</p>
+    <figure class="visual-panel authored-figure">
+      <div class="visual-label">
+        <span>From blinking emitters to localisation</span>
+        <!-- <span>Figure supplied by the researcher</span> -->
+      </div><img src="images/research/figure1.png" alt="Three-stage illustration of sparse fluorophore activation, diffraction-limited point spread functions, and sub-pixel localisation with super-resolution reconstruction" loading="lazy">
+      <figcaption>Conceptual overview of sparse activation, diffraction-limited imaging and localisation-based reconstruction. The illustration is explanatory, not a raw experimental data set.</figcaption>
+    </figure>
+    <div class="detail-grid">
+      <div>
+        <h3>Adaptive PSF detection</h3>
+        <p>An image-specific threshold is obtained from the cumulative distribution of pixel intensities and an entropy criterion. The thresholded image is then used for crude PSF detection before sub-pixel localisation.</p>
+        <div class="equation-card">
+          <span>Entropy criterion</span>
+          <strong>S(x) = -F(x) log F(x) - [1 - F(x)] log[1 - F(x)]</strong>
+          <small>F(x): cumulative distribution function of image intensities.</small>
+        </div>
+        <figure class="visual-panel authored-figure compact-figure">
+          <div class="visual-label">
+            <span>Adaptive entropy-based thresholding</span>
+            <!-- <span>Researcher-created figure</span> -->
+          </div><img src="images/research/figure2.jpg" alt="Noisy and thresholded fluorescence images with a plot of cumulative distribution and entropy used to illustrate threshold selection" loading="lazy"><figcaption>The figure illustrates the entropy-based threshold-selection approach. The plot and image panels are presented as the researcher's explanatory illustration.</figcaption></figure>
+        </div>
+        <div>
+          <h3>Localising crowded emitters</h3>
+          <p>For overlapping PSFs, a convolutional neural network estimates likely emitter-centre locations. Blob detection is then used for sub-pixel localisation of the candidate centres, rather than treating each bright merged region as a single emitter.</p>
+          <div class="mini-pipeline">
+            <span>Diffraction-limited patch</span>
+            <b>→</b>
+            <span>CNN centre map</span>
+            <b>→</b>
+            <span>Sub-pixel localisation</span>
+          </div>
+          <figure class="visual-panel authored-figure compact-figure">
+            <div class="visual-label">
+              <span>CNN-assisted localisation of clustered PSFs</span>
+              <!-- <span>Researcher-created architecture illustration</span> -->
+            </div>
+            <img src="images/research/figure3.jpg" alt="Convolutional neural network architecture for clustered point spread function localisation, from dense overlapping PSFs through a CNN heatmap to blob detection and sub-pixel localisation" loading="lazy">
+            <figcaption>Architecture and processing stages for clustered-PSF localisation. The illustration is used to explain the method, not as a measured output image.</figcaption></figure>
+          </div>
+        </div>
+    
+
+  <section class="research-topic alt-topic" id="realtime">
+    <div class="research-wrap">
+      <div class="topic-heading">
+        <span class="topic-index">02</span>
+        <div><p class="section-kicker">Computational microscopy</p>
+          <h2>Real-time localisation and drift correction</h2>
+        </div>
+      </div>
+      <p class="topic-copy">I have developed software workflows that connect camera acquisition with image processing and live visualisation. The aim is to make localisation and reconstruction available during acquisition, while also estimating image displacement so that drift can be monitored and corrected.</p>
+    <figure class="visual-panel authored-figure">
+      <div class="visual-label">
+        <span>Micro-Manager acquisition and live processing</span>
+        <!-- <span>Researcher-created workflow illustration</span> -->
+      </div>
+      <img src="images/research/figure5.jpg" alt="Micro-Manager camera acquisition feeding a real-time SMLM localisation and reconstruction engine, with live visualisation and output files" loading="lazy"><figcaption>The workflow summarises the acquisition, processing and output stages of the Micro-Manager SMLM localiser. The numerical counters shown inside the interface mock-up are illustrative placeholders, not experimental performance claims.</figcaption>
+    </figure>
+    <div class="detail-grid">
+      <div>
+        <h3>Live SMLM processing</h3>
+        <p>A Micro-Manager workflow acquires camera frames, detects PSFs, estimates emitter positions and updates a super-resolved rendering as localisations accumulate. The software also supports saving localisation data and reconstructed images.</p></div>
+        <div>
+          <h3>Image-based drift estimation</h3>
+          <p>For a stable sample, a reference image and a later frame (or localisation render) can be compared by cross-correlation. The correlation peak estimates the in-plane displacement; a fitted peak position refines the shift estimate before correction is applied.</p>
+        </div>
+      </div>
+    <p class="method-note">
+      <strong>Drift correction:</strong> 
+      the displacement is estimated from the cross-correlation between a reference frame and a subsequent frame. A local fit around the correlation peak provides a sub-pixel shift estimate. No synthetic drift trace or unmeasured performance plot is shown here.</p>
+  </div></section>
+
+  <section class="research-topic" id="wavefront">
+    <div class="research-wrap"><div class="topic-heading">
+      <span class="topic-index">03</span>
+      <div>
+        <p class="section-kicker">Optical metrology · machine learning</p>
+        <h2>Grating-array wavefront sensing</h2>
+      </div>
+    </div>
+    <p class="topic-copy">This work combines a grating-array wavefront sensor with a convolutional neural network to estimate Zernike aberration coefficients from a measured focal-spot pattern. A 5 × 5 binary hologram array generates the spot array; the network predicts the modal coefficients used to reconstruct the incident wavefront.</p>
+    <figure class="visual-panel authored-figure wavefront-panel">
+      <div class="visual-label">
+        <span>Grating-array wavefront sensing and CNN phase reconstruction</span>
+      </div>
+      <img
+        src="images/research/figure6.png"
+        alt="Grating-array wavefront sensor optical setup, convolutional neural network phase predictor, and comparison of applied and CNN-reconstructed wavefront phase maps"
+        loading="lazy"
+      >
+      <figcaption>
+        Overview of the reflective grating-array wavefront sensor, CNN-based Zernike coefficient prediction, and wavefront phase reconstruction. The figure is a researcher-created explanatory illustration.
+      </figcaption>
+    </figure>
+    <!-- <div class="metric-panel wave-metrics"><div><p class="section-kicker">Quantitative result from the paper</p><h3>Wavefront reconstruction error</h3><p>RMSE reported for four test cases, comparing the CNN estimate with the Southwell reconstruction. The values are plotted directly from the paper.</p><p class="data-source">Cases: defocus, coma, and two combinations of higher-order Zernike modes (as defined in the paper).</p></div><div class="bar-chart" role="img" aria-label="RMSE comparison: CNN 0.104, 0.1009, 0.1294, 0.1683; Southwell 0.3414, 0.4692, 0.5401, 0.4997"><div class="chart-legend"><span><i class="cnn-key"></i>CNN</span><span><i class="south-key"></i>Southwell</span></div><div class="chart-row"><label>Case 1</label><div class="bars"><span class="bar cnn" style="width:19.25%"><b>0.104</b></span><span class="bar south" style="width:63.19%"><b>0.3414</b></span></div></div><div class="chart-row"><label>Case 2</label><div class="bars"><span class="bar cnn" style="width:18.68%"><b>0.1009</b></span><span class="bar south" style="width:86.87%"><b>0.4692</b></span></div></div><div class="chart-row"><label>Case 3</label><div class="bars"><span class="bar cnn" style="width:23.96%"><b>0.1294</b></span><span class="bar south" style="width:100%"><b>0.5401</b></span></div></div><div class="chart-row"><label>Case 4</label><div class="bars"><span class="bar cnn" style="width:31.16%"><b>0.1683</b></span><span class="bar south" style="width:92.57%"><b>0.4997</b></span></div></div><div class="axis-caption">RMSE (lower is better; bar lengths scaled to the largest reported value)</div></div><p class="data-source full-source">Source: “Deep Learning-Driven Wavefront Sensing for Grating-Array-Based Wavefront Sensor,” <em>IEEE Sensors Journal</em>, 25(3), 2025. Values transcribed from the four-case comparison in the paper.</p></div> -->
+  </div>
+</section>
+
+  <section class="research-topic alt-topic" id="autofocus">
+    <div class="research-wrap">
+      <div class="topic-heading">
+        <span class="topic-index">04</span>
+        <div>
+          <p class="section-kicker">Optical instrumentation</p>
+          <h2>Astigmatic vortex-beam autofocus</h2>
+        </div>
+      </div>
+      <p class="topic-copy">For long-duration SMLM, axial drift can move the sample away from the focal plane. This autofocus approach uses an astigmatic vortex beam and analyses the reflected spot pattern. The axial position is inferred from the separation between intensity peaks in the mean x- and y-projections, then matched to a calibration lookup table.</p>
+    <figure class="visual-panel authored-figure">
+      <div class="visual-label">
+        <span>Optical arrangement and axial response</span>
+        <!-- <span>Figure supplied by the researcher</span> -->
+      </div><img src="images/research/figure4.png" alt="Astigmatic vortex-beam autofocus optical setup, reflected spot patterns at different axial positions, and calibration lookup curves for peak separation" loading="lazy">
+      <figcaption>Overview of the optical arrangement, qualitative axial spot-pattern changes and calibration lookup reference. The calibration curves should be interpreted alongside the corresponding experimental calibration data.</figcaption></figure>
+    <div class="detail-grid">
+      <div>
+        <h3>Optical arrangement</h3>
+        <p>An 830 nm single-mode laser and a vortex phase plate or SLM generate the beam. Two cylindrical lenses oriented at 90° introduce astigmatism. Beam splitters direct the beam through the objective and route the back-reflected light to a separate autofocus camera.</p>
+      </div>
+      <div>
+        <h3>Signal processing and feedback</h3>
+        <p>The camera image is filtered, projected along x and y, and the squared mean projections are analysed. The two prominent peaks in each projection are located and refined by spline interpolation. Their separations are compared with a calibrated lookup table to estimate axial displacement and drive focus correction.</p>
+      </div></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><div class="footer-inner"><span>Pranjal Choudhury</span><span>© Pranjal Choudhury | All Rights Reserved</span></div></footer>
+<script src="script.js"></script>
+</body></html>
